@@ -29,7 +29,7 @@ export default defineConfig({
     use: {
         actionTimeout: 10000,
         navigationTimeout: 15000,
-        baseURL: 'http://google.com',
+        baseURL: 'https://www.google.com',
         headless: true,
         viewport: null,
         ignoreHTTPSErrors: true,
@@ -40,26 +40,24 @@ export default defineConfig({
         }
     },
 
-    projects: [
+projects: [
     {
         name: 'chromium',
         use: {
-            browserName: 'chromium',
-            viewport: null,
-            launchOptions: {
-                args: ['--start-maximized']
-            }
+            browserName: 'chromium'
         }
     }
-
-        // You can enable these later:
-        // {
-        //     name: 'firefox',
-        //     use: { ...devices['Desktop Firefox'] }
-        // },
-        // {
-        //     name: 'webkit',
-        //     use: { ...devices['Desktop Safari'] }
-        // }
-    ]
+    // {
+    //     name: 'firefox',
+    //     use: {
+    //         browserName: 'firefox'
+    //     }
+    // },
+    // {
+    //     name: 'webkit',
+    //     use: {
+    //         browserName: 'webkit'
+    //     }
+    // }
+]
 });

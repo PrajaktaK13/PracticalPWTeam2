@@ -116,7 +116,7 @@ const { test, expect } = require('@playwright/test');
 
 test.describe('Parallel Hooks Demo', () => {
 
-    test.describe.configure({ mode: 'parallel' })
+    test.describe.configure({ mode: 'parallel' });
 
     test.beforeAll(async ({}, testInfo) => {
         console.log(
@@ -151,7 +151,6 @@ test.describe('Parallel Hooks Demo', () => {
             await expect(page.locator('#username')).toBeVisible();
 
         });
-
     }
 
 });

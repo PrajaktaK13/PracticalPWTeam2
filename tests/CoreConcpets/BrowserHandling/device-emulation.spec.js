@@ -38,7 +38,9 @@ Remember: emulation does not mean you are testing on a real physical phone.
 
 /*
 What is a device profile?
-Playwright provides predefined profiles for devices such as iPhones. A profile can include viewport dimensions, device scale factor, mobile settings, touch support, and user-agent information.
+Playwright provides predefined profiles for devices such as iPhones. 
+A profile can include viewport dimensions, device scale factor, mobile settings, touch support, 
+and user-agent information.
 
 Instead of configuring each setting individually, we can reuse a profile.
 

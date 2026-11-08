@@ -34,7 +34,7 @@ test.describe('Login Module', () => {
         await page.locator('#username').fill("tomsmith");
         await page.locator('#password').fill("SuperSecretPassword!");
         await page.getByRole('button', {name: ' Login'}).click();
-        await expect(page).toHaveURL(/secure/);
+        await expect(page).toHaveURL(/secure/);       
         
     });
 
