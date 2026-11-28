@@ -1,6 +1,9 @@
-const { test, expect } = require('@playwright/test');
+const { test, expect, chromium } = require('@playwright/test');
 
-test('Create two isolated browser contexts', async ({ browser }) => {   
+test('Create two isolated browser contexts', async () => {   
+
+  // 1. Launch a browser
+    const browser = await chromium.launch({ headless: false });
 
   // A Browser Context in Playwright means an isolated browser session. 
   // It keeps its own cookies, local storage, and login information separate from other browser contexts.
@@ -31,4 +34,6 @@ test('Create two isolated browser contexts', async ({ browser }) => {
   // Close both sessions
   await context1.close(); // closes the first context and its pages.
   await context2.close();
+
+  await browser.close();
 });

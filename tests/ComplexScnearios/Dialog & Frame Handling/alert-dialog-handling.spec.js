@@ -1,11 +1,12 @@
 /*
 Alert/Dialog handling
 1. What is a Dialog in Playwright?
-A dialog is a small browser popup that appears to display a message or ask the user for confirmation or input.
+A dialog is a small browser popup that appears to display a message or ask the user for confirmation 
+or input.
 
 For example, when you click a button and the browser displays:
-example.com says
 
+example.com says
 Are you sure you want to continue?
 Cancel
 OK

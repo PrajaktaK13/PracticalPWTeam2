@@ -11,9 +11,11 @@ test('Select an option from dropdown', async ({ page }) => {
 
     const dropdown = page.locator('#dropdown');
 
-    await dropdown.selectOption('1');
+    //await dropdown.selectOption('1');  
+    
+    await dropdown.selectOption({ index: 2 });
 
-    await expect(dropdown).toHaveValue('1');
+    await expect(dropdown).toHaveValue('2');
 
 });
 

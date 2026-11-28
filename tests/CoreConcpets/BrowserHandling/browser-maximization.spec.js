@@ -9,8 +9,8 @@ The browser content occupies the screen, hiding the usual browser controls.
 
 */
 
-const { test, expect } = require('@playwright/test');
-const { chromium } = require('playwright');
+const { test, expect, chromium } = require('@playwright/test');
+
 
 test('Maximize browser window', async () => {
 

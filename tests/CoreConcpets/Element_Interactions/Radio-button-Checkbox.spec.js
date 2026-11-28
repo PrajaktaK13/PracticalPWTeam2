@@ -39,6 +39,10 @@ test('Radio button Checkbox test', async ({ page }) => {
     const femaleRadio = page.locator('#gender-radio-2');
  
     await femaleLabel.click();
+
+    console.log(await femaleLabel.textContent());
+
+    // await femaleLabel.uncheck(); : We can not write as Radio buttons can not be unchecked.
  
     await expect(femaleRadio).toBeChecked();
 
@@ -46,9 +50,13 @@ test('Radio button Checkbox test', async ({ page }) => {
 
     await sportsCheck.click();
 
+    console.log(await sportsCheck.textContent());   
+
     await expect(sportsCheck).toBeChecked();   
 
     await sportsCheck.uncheck();
+
+     await expect(sportsCheck).toHaveText("Sports");
 
     console.log(await sportsCheck.isChecked());
 
@@ -58,26 +66,26 @@ test('Radio button Checkbox test', async ({ page }) => {
 });
 
 
-// test('Radio button Checkbox test1', async ({ page }) => {
+test('Radio button Checkbox test1', async ({ page }) => {
 
-//     await page.goto(
-//         'https://www.playwrightautomation.com/practice.html?utm_source=chatgpt.com'
-//     );
+    await page.goto(
+        'https://www.playwrightautomation.com/practice.html?utm_source=chatgpt.com'
+    );
 
-//        // Locate the second gender radio button
-//     const gender= await page.locator("#gender-male");
+       // Locate the second gender radio button
+    const gender= await page.locator("#gender-male");
 
-//     console.log('Count:', await gender.count());
-//     console.log('Visible:', await gender.isVisible());
-//     console.log('Enabled:', await gender.isEnabled());
+    console.log('Count:', await gender.count());
+    console.log('Visible:', await gender.isVisible());
+    console.log('Enabled:', await gender.isEnabled());
 
-//     // Select the radio button
-//     await gender.check();
+    // Select the radio button
+    await gender.check();
 
-//     // Verify that it is selected
-//     await expect(gender).toBeChecked();
+    // Verify that it is selected
+    await expect(gender).toBeChecked();
 
-// });
+});
 
 
 

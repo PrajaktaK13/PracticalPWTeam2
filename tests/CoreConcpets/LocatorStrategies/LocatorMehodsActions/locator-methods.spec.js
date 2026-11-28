@@ -21,7 +21,7 @@ test('Practice locator methods', async ({ page }) => {
     console.log('Count:', await searchBox.count());
     console.log('Visible:', await searchBox.isVisible());
     console.log('Editable:',await searchBox.isEditable());
-    console.log("Enable:",await searchBox.isEditable());
+    console.log("Enable:",await searchBox.isEnabled());
     console.log("Hidden:",await searchBox.isHidden());
 
   
@@ -59,7 +59,7 @@ test('Get textContent', async ({ page }) => {
 
 /*
 What is the difference?
-Feature	                              innerText()	       textContent()
+Feature	                              innerText()	            textContent()
 Gets visible, rendered text	             Yes	               Not necessarily
 Includes hidden text	                Generally no	            Yes
 Considers rendered layout	              Yes	                    No

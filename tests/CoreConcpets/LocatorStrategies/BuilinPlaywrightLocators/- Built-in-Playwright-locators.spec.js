@@ -43,7 +43,7 @@ test('Built-in Locators', async ({ page }) => {
 
     await expect(searchBar).toBeVisible();
 
-    const festivalImage= page.getByAltText('Jan26_Event');
+    const festivalImage= page.getByAltText('ALtext-Test');
 
     await expect(festivalImage).toBeVisible();
 

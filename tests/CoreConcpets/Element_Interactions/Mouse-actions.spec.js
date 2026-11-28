@@ -31,9 +31,7 @@ test('Mouse click hover actions', async ({ page }) => {
 
     const signinSection= page.locator('#nav-al-signin');
 
-    accountListButton.hover();   // mouse hover
-
-    await page.waitForTimeout(2000);
+    accountListButton.hover();   // mouse hover   
 
     await expect(signinSection).toBeVisible();    
 

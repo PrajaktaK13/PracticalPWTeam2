@@ -61,3 +61,17 @@ test('Basic element interactions', async ({ page }) => {
 });
 
 // diffrence between fill() and type().
+
+test('TextBox Interaction', async ({page})=>{
+
+    await page.goto("https://mail.rediff.com/cgi-bin/login.cgi");
+
+    const userName= await page.locator('#login1');
+
+    await userName.fill("Prajakta123");
+
+    console.log(await userName.inputValue());
+
+    await expect(userName).toHaveValue("Prajakta123");
+
+})

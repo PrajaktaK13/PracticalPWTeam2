@@ -39,6 +39,8 @@ test('Textbox interactions', async ({ page }) => {
     // 3. Verify the value
     await expect(firstName).toHaveValue('Prajakta');
 
+    
+
 
     // 4. Press a keyboard key
     await firstName.press('Enter');

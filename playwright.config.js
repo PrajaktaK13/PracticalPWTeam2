@@ -14,7 +14,7 @@ export default defineConfig({
     workers: process.env.CI ? 1 : 2,
 
     // Report
-    reporter: [['html', { open: 'never' }]],
+    reporter: [['html']],
 
     // Global timeout for the complete test run
     globalTimeout: 300000,

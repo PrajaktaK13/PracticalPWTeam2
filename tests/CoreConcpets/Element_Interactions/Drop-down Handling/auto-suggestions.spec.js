@@ -20,7 +20,7 @@ test('AutoDropDown test', async ({page})=>{
     await page.pause();
 
     for(let i=0; i<8; i++){
-       const prodName= page.locator("li[class='as-item']").nth(i)
+       const prodName= page.locator("li[class='as-item']").nth(i);
        const name = page.locator("li[class='as-item']").nth(i).textContent();
        console.log(await name);
        if(await name === 'Smart Monitor'){

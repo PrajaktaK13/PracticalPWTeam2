@@ -70,19 +70,33 @@ const { test, expect } = require('@playwright/test');
 
 test('Practice ARIA roles', async ({ page }) => {
 
-    await page.goto("https://www.amazon.in/");
+    await page.goto('https://www.amazon.in/');
 
-    await page.waitForTimeout(3000);
-     const shortCut = page.getByRole('heading', {
-         name: 'Keyboard shortcuts'
-     });   
+    console.log('URL:', page.url());
+    console.log('Title:', await page.title());
+
+    console.log(
+    'Body:',
+    await page.locator('body').innerText()
+     );
+
+    const logo= page.getByRole('link', {
+        name:'Amazon.in'
+    });
+
+    await expect(logo).toBeVisible();
+
+    //await page.waitForTimeout(3000);
+    //  const shortCut = page.getByRole('heading', {
+    //      name: 'Keyboard shortcuts'
+    //  });   
 
 
     const playButton = page.getByRole('button', {
         name: 'play'
     }).first();
 
-    await page.waitForTimeout(3000);
+    //await page.waitForTimeout(3000);
     const accountList= page.getByText('Account & Lists' , {
         exact: true
     });
@@ -107,7 +121,7 @@ test('Practice ARIA roles', async ({ page }) => {
     //     name: 'Forgot password?'
     // });
 
-    await expect(shortCut).toBeVisible();
+    //await expect(shortCut).toBeVisible();
     await expect(playButton).toBeVisible();
     await expect(email).toBeVisible();
     // await expect(loginButton).toBeVisible();

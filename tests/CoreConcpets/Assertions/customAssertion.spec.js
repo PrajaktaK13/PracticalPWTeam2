@@ -30,3 +30,18 @@ test('Check welcome message', async ({ page }) => {
 });
 
 // with extend
+
+
+require('./customAssertions');
+
+test('Verify login button is ready', async ({ page }) => {
+
+    await page.goto('https://the-internet.herokuapp.com/login');
+
+    const loginButton = page.getByRole('button', {
+        name: 'Login'
+    });
+
+    await expect(loginButton).toBeReadyForUser();
+
+});
